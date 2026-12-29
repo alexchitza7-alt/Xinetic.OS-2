@@ -1,22 +1,36 @@
 # Xinetic Plasma Configuration
 
-Configuration files for the KDE Plasma desktop environment used by Xinetic.OS 2.0.
+The KDE Plasma desktop configuration for Xinetic.OS 2.0.
 
-## Planned Customization
+## Desktop Environment
 
-- Custom desktop panel
-- Application launcher layout
-- Desktop wallpaper
-- System tray configuration
-- Graphite, white, and silver visual identity
-- Custom window decorations
+Xinetic.OS 2.0 uses KDE Plasma as its planned desktop foundation.
+
+## Planned Features
+
+- Custom Xinetic application launcher
+- Graphite desktop panel
+- Official Xinetic wallpaper
+- Xinetic colour scheme
+- Custom system tray layout
 - Consistent desktop icons
+- Custom window decorations
 
-## Desktop Goals
+## Visual Identity
 
-Create a clean, modern KDE Plasma experience with a dark graphite background, white interface details, and silver highlights.
+| Element | Colour |
+|---|---|
+| Background | #101419 |
+| Surfaces | #191F26 |
+| Primary details | #FFFFFF |
+| Secondary details | #C8D0D8 |
 
-## Status
+## Configuration Goals
 
-Configuration planning.
-Plasma integration is not yet implemented.
+The goal is to create a polished KDE Plasma experience that feels like a complete operating system rather than a website mockup.
+
+## Development Status
+
+Documentation and initial theme assets are available.
+
+Actual KDE Plasma configuration and integration are still under development.
